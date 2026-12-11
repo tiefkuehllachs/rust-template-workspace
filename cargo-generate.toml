@@ -1,0 +1,6 @@
+[hooks]
+pre = ["defaults.rhai"]
+
+[template]
+cargo_generate_version = ">=0.26"
+ignore = ["defaults.rhai"]
